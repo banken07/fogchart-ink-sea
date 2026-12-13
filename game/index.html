@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FOGCHART II — Atlas of the Ink Sea</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>FOGCHART II</h1>
+    <p class="tagline">Atlas of the Ink Sea</p>
+  </div>
+  <div class="atlas-head">
+    <h2 id="atlas-name">Atlas I · First Ink</h2>
+    <p id="objective">Chart the fog.</p>
+  </div>
+  <div class="hud">
+    <div class="hud-box"><span class="hud-label">TIME</span><span id="hud-time">0:00</span></div>
+    <div class="hud-box"><span class="hud-label">MOVES</span><span id="hud-moves">0</span></div>
+    <div class="hud-box"><span class="hud-label">SCORE</span><span id="hud-score" class="score-num">0</span></div>
+  </div>
+</header>
+<main>
+  <section class="board-wrap">
+    <canvas id="board" width="864" height="596"></canvas>
+    <div id="danger-banner">⚠ INK WARDEN HAS YOUR SCENT — RUN!</div>
+    <div id="toast"></div>
+    <div id="overlay">
+      <div class="overlay-card">
+        <h2 id="overlay-title"></h2>
+        <div id="overlay-body"></div>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <section class="panel chart-panel">
+      <div class="panel-head"><h3>THE CHART</h3><span id="charted">0% charted</span></div>
+      <canvas id="chart" width="300" height="150"></canvas>
+      <p class="panel-note">Ink fills the parchment where your lantern has been.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><h3>THE EXPEDITION</h3><span id="par-line">par —</span></div>
+      <div class="oil-row">
+        <span id="oil-label">Lantern oil 100/100</span>
+        <div class="oil-bar"><div id="oil-fill"></div></div>
+      </div>
+      <p id="keys-line" class="stat-line">🗝️ Keys 0 held</p>
+      <p id="relics-line" class="stat-line">💎 Relics 0</p>
+      <p id="hearts-line" class="stat-line">♥ Hearts 3</p>
+      <p id="score-breakdown" class="breakdown">Score 0</p>
+      <p id="feats-mini" class="stat-line">🏅 Feats 0/18</p>
+      <p id="message" class="message">Chart the fog.</p>
+      <div class="diff-row">
+        <span>Difficulty</span>
+        <button class="diff-btn" data-diff="calm">Calm</button>
+        <button class="diff-btn" data-diff="standard">Standard</button>
+        <button class="diff-btn" data-diff="tempest">Tempest</button>
+      </div>
+      <p class="controls">WASD / arrows step · click a neighbouring cell<br>
+      H hint (−8 oil) · F feats · R restart · Space pause · M mute · N next</p>
+      <div class="btn-row">
+        <button id="btn-hint">Hint</button>
+        <button id="btn-feats">Feats</button>
+        <button id="btn-restart">Restart</button>
+        <button id="btn-next">Next atlas</button>
+      </div>
+    </section>
+  </aside>
+</main>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

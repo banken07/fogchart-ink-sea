@@ -1,0 +1,1 @@
+{"description":"FOGCHART II — Atlas of the Ink Sea: 8 fog-of-war maze atlases x 3 difficulties, ink keys and sealed gates, 3 warden kinds, portals, relic upgrades, 18 feats, par stars.","license":"MIT","name":"fogchart-ink-sea","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
